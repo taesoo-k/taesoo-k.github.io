@@ -107,6 +107,10 @@ cv:
       - title: National Science & Technology Scholarship
         awarder: Republic of Korea
 
+    Professional Service:
+      - label: Reviewer, IEEE Transactions on Components, Packaging and Manufacturing Technology
+        details: 2026
+
     Skills:
       - name: Simulation / EM Tools
         icon: fa-solid fa-microchip
